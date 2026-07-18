@@ -1,0 +1,151 @@
+*{
+margin: 0%;
+padding: 0%;
+/* box-sizing: border-box; */
+}
+html,body{
+height: 100vh;
+width: 100vw;
+display: flex;
+/* gap: 15px; */
+justify-content: center;
+align-items: center;
+background:linear-gradient(#fcbe03,#0d698e);
+font-family: "Poppins", sans-serif;
+}
+ 
+.mainbox{
+    height: 500px;
+    width: 350px;
+    border-radius: 15px;
+    background:linear-gradient(108deg,#1a2344, #be9e2a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: rgb(255, 255, 255);
+}
+
+.Weather{
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.foreCasts{
+        font-size: 50px;
+        font: optional;
+        color:#ddb130;
+}
+
+.start,.homebtn{
+    height: 40px;
+    width: 150px;
+    border-radius: 20px;
+    background-color: #cfe80f;
+    color: #000000;
+    outline: none;
+    border: none;
+}
+
+.start:hover,.homebtn:hover{
+    background: #e0ab0c;
+    transform: scale(1.02);
+    transform-origin: all 0.1s ease-in-out;
+}
+
+.searchbox{
+    height: 40px;
+    width: 300px;
+    background-color:rgb(216, 210, 210) ;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    display: flex;
+    /* gap: 10px; */
+}
+
+.searchbox input{
+     height: 40px;
+    width: 230px;
+    outline: none;
+    border-radius: 10px;
+    padding-left: 5px;
+    font-size: 15px;
+}
+
+.searchbox button{
+    height: 36px;
+    width: 75px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchbox button img{
+    width: 22px;
+    /* margin-right: 5px; */
+    /* height: 30px; */
+}
+
+.iconbox{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.iconbox img{
+    width: 180px;
+}
+
+.tempbox{
+     height: 100px;
+    width: 280px;
+    text-align: center;
+}
+
+#temp{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 60px;
+    font-weight: 500;
+}
+
+#city{
+    font-size: 30px;
+    font-weight: 300;
+    color: #ddb130;
+}
+
+.extradetails{
+    height: 100px;
+    width: 280px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.wind,.humidity{
+    display: flex;
+    align-items: center;
+}
+
+#windIcon,#humidityIcon{
+    width: 50px;
+    margin-right: 5px;
+}
+
+#windSpeed,#humiditySpeed{
+    font-weight: bold;
+}
+
+#info{
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.inactive{
+    display: none;
+}
